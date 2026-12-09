@@ -1,8 +1,6 @@
-# AGV Navigation for ESP32
+# AGV Prototype Using ESP32 and A*
 
 Firmware for a small indoor **Automated Guided Vehicle (AGV)** that plans a route on a grid map with **A\*** and drives it using **encoder + gyroscope dead reckoning**. Written in C++ for the ESP32 (Arduino framework).
-
-<!-- Add a photo or GIF of the robot here: docs/images/agv.jpg -->
 
 ## Features
 
