@@ -2,6 +2,8 @@
 
 Firmware for a small indoor **Automated Guided Vehicle (AGV)** that plans a route on a grid map with **A\*** and drives it using **encoder + gyroscope dead reckoning**. Written in C++ for the ESP32 (Arduino framework).
 
+## DEMO
+[Watch the demo video on Instagram](https://www.instagram.com/p/DcQDWK4GbWe/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
 ## Features
 
 - **A\* path planning** on a 78×17 grid (60 cm per cell), 4-directional movement, Manhattan heuristic
